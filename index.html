@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Der Zweite Weltkrieg – Schwerpunkt Machtergreifung Hitlers</title>
+  <style>
+    :root{
+      --bg:#101217; --card:#171b24; --text:#f2f4f8; --muted:#bac2d1; --accent:#d7aa48; --red:#b93b3b; --line:#303747;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);overflow:hidden}
+    .deck{height:100vh;width:100vw;position:relative}
+    .slide{display:none;height:100vh;width:100vw;padding:56px 72px 84px;background:
+      radial-gradient(circle at top left,rgba(215,170,72,.16),transparent 38%),
+      linear-gradient(145deg,#101217 0%,#151923 62%,#0d0f14 100%);}
+    .slide.active{display:flex;flex-direction:column;justify-content:center}
+    h1{font-size:clamp(42px,6vw,84px);line-height:1.02;margin:0 0 24px;font-weight:850;letter-spacing:-.04em}
+    h2{font-size:clamp(34px,4.6vw,60px);line-height:1.05;margin:0 0 28px;font-weight:820;letter-spacing:-.035em}
+    h3{font-size:28px;margin:0 0 12px;color:var(--accent)}
+    p,li{font-size:clamp(20px,2vw,30px);line-height:1.35;color:var(--text)}
+    .muted{color:var(--muted)} .accent{color:var(--accent)} .danger{color:#ff8585}
+    .kicker{font-size:18px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-weight:800;margin-bottom:14px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:rgba(23,27,36,.86);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 16px 50px rgba(0,0,0,.24)}
+    .small p,.small li{font-size:21px}.tiny{font-size:16px;color:var(--muted)}
+    ul{margin:0;padding-left:1.15em} li{margin:.35em 0}
+    .timeline{border-left:4px solid var(--accent);padding-left:24px}.event{margin:0 0 18px}.date{font-weight:850;color:var(--accent)}
+    .quote{font-size:28px;line-height:1.35;border-left:5px solid var(--accent);padding-left:22px;color:#fff}
+    .source{font-size:17px;color:var(--muted);margin-top:10px}.source a{color:var(--accent)}
+    .nav{position:fixed;bottom:22px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;z-index:10}
+    button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:16px;cursor:pointer} button:hover{border-color:var(--accent)}
+    .count{font-size:15px;color:var(--muted);min-width:72px;text-align:center}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 12px;margin:4px 6px 4px 0;background:rgba(255,255,255,.04);font-size:18px;color:var(--muted)}
+    .focus{font-size:36px;font-weight:820}.warn{background:rgba(185,59,59,.16);border-color:rgba(255,133,133,.34)}
+    @media print{body{overflow:visible;background:white}.slide{display:flex!important;page-break-after:always;height:100vh}.nav{display:none}}
+  </style>
+</head>
+<body>
+<div class="deck">
+  <section class="slide active">
+    <div class="kicker">HTML-Präsentation</div>
+    <h1>Der Zweite Weltkrieg</h1>
+    <p class="focus">Schwerpunkt: Hitlers Machtübernahme und die Zerstörung der Demokratie 1933</p>
+    <p class="muted">Mit Primärquellen, Sekundärquellen und Quellenkritik.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Leitfrage</div>
+    <h2>Wie wurde aus einer Demokratie eine Diktatur?</h2>
+    <div class="grid">
+      <div class="card"><h3>These</h3><p>Hitler kam nicht durch einen einzelnen „Putsch“ an die Macht, sondern durch eine Verbindung aus legalen Verfahren, Gewalt, Propaganda, Elitenunterstützung und Ausschaltung politischer Gegner.</p></div>
+      <div class="card warn"><h3>Wichtig</h3><p>Der Begriff „Machtergreifung“ ist problematisch: Er verschleiert, dass konservative Eliten Hitler am 30. Januar 1933 aktiv zum Reichskanzler machten.</p></div>
+    </div>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Kontext vor 1933</div>
+    <h2>Krisen der Weimarer Republik</h2>
+    <div class="grid3">
+      <div class="card"><h3>Politisch</h3><ul><li>instabile Regierungen</li><li>Präsidialkabinette</li><li>Vertrauensverlust in Parteien</li></ul></div>
+      <div class="card"><h3>Wirtschaftlich</h3><ul><li>Weltwirtschaftskrise ab 1929</li><li>Massenarbeitslosigkeit</li><li>soziale Abstiegsängste</li></ul></div>
+      <div class="card"><h3>Gesellschaftlich</h3><ul><li>Radikalisierung</li><li>politische Gewalt</li><li>Antisemitismus und Nationalismus</li></ul></div>
+    </div>
+    <p class="source">Sekundärquellen: bpb; USHMM.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">30. Januar 1933</div>
+    <h2>Ernennung Hitlers zum Reichskanzler</h2>
+    <div class="grid">
+      <div class="card"><p><span class="date">30.01.1933:</span> Reichspräsident Paul von Hindenburg ernennt Adolf Hitler zum Reichskanzler.</p><p>Die NSDAP stellt zunächst nur einen Teil der Regierung. Konservative Politiker glauben, Hitler kontrollieren zu können.</p></div>
+      <div class="card"><h3>Deutung</h3><p>Das war keine automatische Folge der Wahlen, sondern eine politische Entscheidung im Umfeld Hindenburgs, Papens und konservativer Machteliten.</p></div>
+    </div>
+    <p class="source">Quelle: Deutsches Historisches Museum, „Ernennung Hitlers zum Reichskanzler“.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Februar–März 1933</div>
+    <h2>Vom Kanzler zur Diktatur: Schlüsselereignisse</h2>
+    <div class="timeline">
+      <p class="event"><span class="date">27. Februar:</span> Reichstagsbrand.</p>
+      <p class="event"><span class="date">28. Februar:</span> Reichstagsbrandverordnung: Grundrechte werden außer Kraft gesetzt.</p>
+      <p class="event"><span class="date">5. März:</span> Reichstagswahl unter massiver Einschüchterung.</p>
+      <p class="event"><span class="date">23./24. März:</span> Ermächtigungsgesetz: Regierung kann ohne Parlament Gesetze erlassen.</p>
+      <p class="event"><span class="date">Mai–Juli:</span> Gewerkschaften und Parteien werden zerschlagen bzw. verboten.</p>
+    </div>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Primärquelle 1</div>
+    <h2>Reichstagsbrandverordnung</h2>
+    <div class="card">
+      <p class="quote">Die Verordnung setzte zentrale Grundrechte außer Kraft: persönliche Freiheit, Meinungsfreiheit, Pressefreiheit, Versammlungsfreiheit und Briefgeheimnis.</p>
+      <p>Folge: politische Gegner – besonders Kommunisten und Sozialdemokraten – konnten verfolgt, verhaftet und aus dem öffentlichen Leben gedrängt werden.</p>
+    </div>
+    <p class="source">Primärquelle: „Verordnung des Reichspräsidenten zum Schutz von Volk und Staat“, 28. Februar 1933, dokumentiert bei German History in Documents and Images.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Primärquelle 2</div>
+    <h2>Ermächtigungsgesetz</h2>
+    <div class="grid">
+      <div class="card"><p class="quote">„Reichsgesetze können außer in dem in der Reichsverfassung vorgesehenen Verfahren auch durch die Reichsregierung beschlossen werden.“</p></div>
+      <div class="card"><h3>Analyse</h3><ul><li>Parlament wird praktisch entmachtet.</li><li>Gewaltenteilung wird aufgehoben.</li><li>Verfassungsbruch erhält scheinbar legale Form.</li></ul></div>
+    </div>
+    <p class="source">Primärquelle: „Gesetz zur Behebung der Not von Volk und Reich“, 24. März 1933, dokumentiert bei GHDI.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Parlament unter Druck</div>
+    <h2>Warum wurde das Ermächtigungsgesetz angenommen?</h2>
+    <div class="grid">
+      <div class="card"><h3>Formaler Rahmen</h3><ul><li>Zweidrittelmehrheit erforderlich</li><li>KPD-Mandate faktisch ausgeschaltet</li><li>SPD stimmte als einzige Fraktion dagegen</li></ul></div>
+      <div class="card"><h3>Gewaltkulisse</h3><ul><li>SA und SS im Umfeld der Abstimmung</li><li>Verhaftungen und Einschüchterung</li><li>bürgerliche Parteien stimmten zu</li></ul></div>
+    </div>
+    <p class="source">Sekundärquellen: Bundestag; DHM; bpb.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Gleichschaltung</div>
+    <h2>Ausbau der Diktatur 1933/34</h2>
+    <div class="grid3">
+      <div class="card"><h3>Staat</h3><p>Länder, Verwaltung und Justiz werden auf NS-Kurs gebracht.</p></div>
+      <div class="card"><h3>Gesellschaft</h3><p>Gewerkschaften, Vereine, Presse und Kultur werden kontrolliert.</p></div>
+      <div class="card"><h3>Parteien</h3><p>Bis Juli 1933 bleibt nur die NSDAP als zugelassene Partei.</p></div>
+    </div>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Verbindung zum Zweiten Weltkrieg</div>
+    <h2>Von der Diktatur zum Angriffskrieg</h2>
+    <div class="card">
+      <p>Die nationalsozialistische Diktatur schuf die politischen Voraussetzungen für Aufrüstung, Expansion und Krieg. Opposition war ausgeschaltet; Entscheidungen konnten zentral und ohne demokratische Kontrolle durchgesetzt werden.</p>
+      <p><span class="date">1. September 1939:</span> Deutschland überfällt Polen. Damit beginnt in Europa der Zweite Weltkrieg.</p>
+    </div>
+    <p class="source">Sekundärquelle: bpb, „Entstehung, Verlauf und Folgen“; National Archives.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Verlauf 1939–1945</div>
+    <h2>Grundstruktur des Krieges</h2>
+    <div class="timeline">
+      <p class="event"><span class="date">1939–1941:</span> deutsche Expansion in Europa; Besetzung Polens, Westfeldzug, Balkankrieg.</p>
+      <p class="event"><span class="date">1941:</span> Angriff auf die Sowjetunion; Krieg wird Vernichtungskrieg.</p>
+      <p class="event"><span class="date">1941–1945:</span> globaler Krieg nach Japans Angriff auf Pearl Harbor und Kriegseintritt der USA.</p>
+      <p class="event"><span class="date">1942/43:</span> Wendepunkte u. a. Stalingrad, El Alamein, Midway.</p>
+      <p class="event"><span class="date">1945:</span> Kapitulation Deutschlands am 8. Mai; Kapitulation Japans am 2. September.</p>
+    </div>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Ideologie und Gewalt</div>
+    <h2>Der Krieg als Vernichtungs- und Weltanschauungskrieg</h2>
+    <div class="grid">
+      <div class="card"><h3>Rassenideologie</h3><p>Antisemitismus und rassistische Herrschaftsvorstellungen prägten Politik, Besatzung und Gewalt.</p></div>
+      <div class="card"><h3>Holocaust</h3><p>Etwa sechs Millionen europäische Jüdinnen und Juden wurden von den Nationalsozialisten und ihren Helfern ermordet.</p></div>
+    </div>
+    <p class="source">Sekundärquellen: bpb; USHMM.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Folgen</div>
+    <h2>Bilanz des Zweiten Weltkriegs</h2>
+    <div class="grid3">
+      <div class="card"><h3>Menschen</h3><p>60–70 Millionen Tote; Flucht, Vertreibung, Traumatisierung.</p></div>
+      <div class="card"><h3>Europa</h3><p>Zerstörung, Besatzungszonen, Teilung Deutschlands, neue Grenzen.</p></div>
+      <div class="card"><h3>Weltordnung</h3><p>Aufstieg der USA und UdSSR zu Supermächten; Beginn des Kalten Krieges.</p></div>
+    </div>
+    <p class="source">Sekundärquelle: bpb, „Kriegsfolgen“.</p>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Quellenkritik</div>
+    <h2>Primärquellen vs. Sekundärquellen</h2>
+    <div class="grid">
+      <div class="card"><h3>Primärquellen</h3><p>Entstanden in der Zeit selbst: Gesetze, Reden, Zeitungen, Fotos, Akten. Sie zeigen Sprache, Selbstdeutung und Herrschaftspraxis, müssen aber kritisch auf Perspektive und Zweck geprüft werden.</p></div>
+      <div class="card"><h3>Sekundärquellen</h3><p>Spätere historische Analysen: bpb, DHM, Bundestag, USHMM. Sie ordnen Ereignisse ein, vergleichen Quellen und bewerten Zusammenhänge.</p></div>
+    </div>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Diskussion</div>
+    <h2>Arbeitsfragen</h2>
+    <div class="card">
+      <ol>
+        <li>Warum ist „Machtergreifung“ als Begriff problematisch?</li>
+        <li>Welche Rolle spielten Gewalt und Legalität gleichzeitig?</li>
+        <li>Warum war das Ermächtigungsgesetz der entscheidende Schritt zur Diktatur?</li>
+        <li>Wie hängen Diktatur, Ideologie und Angriffskrieg zusammen?</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="slide small">
+    <div class="kicker">Quellen</div>
+    <h2>Primär- und Sekundärquellen</h2>
+    <div class="card" style="overflow:auto;max-height:68vh">
+      <p><strong>Primärquellen</strong></p>
+      <p><a href="https://germanhistorydocs.org/en/nazi-germany-1933-1945/decree-of-the-reich-president-for-the-protection-of-the-people-and-state-reichstag-fire-decree-february-28-1933" target="_blank">GHDI: Reichstagsbrandverordnung, 28. Februar 1933</a></p>
+      <p><a href="https://germanhistorydocs.org/en/nazi-germany-1933-1945/the-enabling-act-march-24-1933" target="_blank">GHDI: Ermächtigungsgesetz, 24. März 1933</a></p>
+      <p><a href="https://history.state.gov/historicaldocuments/frus1939v01/comp2" target="_blank">Office of the Historian: Dokumente zum Beginn der europäischen Kriegsphase 1939</a></p>
+      <p><strong>Sekundärquellen</strong></p>
+      <p><a href="https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/ernennung-hitlers-zum-reichskanzler" target="_blank">DHM: Ernennung Hitlers zum Reichskanzler</a></p>
+      <p><a href="https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/ermaechtigungsgesetz" target="_blank">DHM: Ermächtigungsgesetz</a></p>
+      <p><a href="https://www.bpb.de/kurz-knapp/hintergrund-aktuell/265402/reichstagsbrand-auf-dem-weg-in-die-diktatur/" target="_blank">bpb: Reichstagsbrand – auf dem Weg in die Diktatur</a></p>
+      <p><a href="https://www.bpb.de/kurz-knapp/hintergrund-aktuell/156904/1933-reichstag-verabschiedet-ermaechtigungsgesetz/" target="_blank">bpb: Reichstag verabschiedet Ermächtigungsgesetz</a></p>
+      <p><a href="https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/der-zweite-weltkrieg/199393/entstehung-verlauf-und-folgen/" target="_blank">bpb: Der Zweite Weltkrieg – Entstehung, Verlauf und Folgen</a></p>
+      <p><a href="https://www.bundestag.de/dokumente/textarchiv/1933-03-23-ermaechtigungsgesetz-938540" target="_blank">Deutscher Bundestag: 23. März 1933 – Reichstag billigt Ermächtigungsgesetz</a></p>
+      <p><a href="https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power" target="_blank">USHMM: Adolf Hitler and the Nazi Rise to Power</a></p>
+      <p><a href="https://encyclopedia.ushmm.org/content/en/article/the-enabling-act" target="_blank">USHMM: The Enabling Act of 1933</a></p>
+    </div>
+  </section>
+</div>
+
+<div class="nav">
+  <button onclick="prevSlide()">← Zurück</button>
+  <span class="count" id="count"></span>
+  <button onclick="nextSlide()">Weiter →</button>
+</div>
+<script>
+  const slides=[...document.querySelectorAll('.slide')]; let i=0;
+  function show(n){slides[i].classList.remove('active'); i=(n+slides.length)%slides.length; slides[i].classList.add('active'); document.getElementById('count').textContent=(i+1)+' / '+slides.length;}
+  function nextSlide(){show(i+1)} function prevSlide(){show(i-1)} show(0);
+  document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))nextSlide(); if(['ArrowLeft','PageUp'].includes(e.key))prevSlide();});
+</script>
+</body>
+</html>
